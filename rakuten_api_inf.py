@@ -64,7 +64,7 @@ def api_inf():
 ##-- ◆ 1 .  初期入力設定
 ##--------------------------------------------------
 DOMIN_URL = 'https://app.rakuten.co.jp/services/api/Travel/SimpleHotelSearch/20170426'
-APP_ID='1034503738927787123'
+APP_ID='1111111111111111111'
 area_info_list = {
 	'横浜': ['kanagawa','yokohama'],
 	'那覇': ['okinawa','nahashi'],
